@@ -1,6 +1,6 @@
 # Algoritmo Genético: Função 13
 
-Algoritmo genético em Python que **maximiza** a Função 13 no intervalo x, y ∈ [0, 4]. Trabalho de Otimização Combinatória (2024), Unioeste, Campus Cascavel.
+Trabalho de Otimização Combinatória. Algoritmo genético em Python que **maximiza** a Função 13 no intervalo x, y ∈ [0, 4]. 
 
 ![Função 13](imgs/funcao13.png)
 
